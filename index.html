@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Make the page responsive on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hula Doodle</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Page heading -->
+        <header class="header">
+            <h1>Hula Doodle</h1>
+            <p>Draw anything. Let's see what I can guess!</p>
+        </header>
+
+        <!-- Main drawing area -->
+        <section class="drawing-section">
+
+            <h2>Your Drawing</h2>
+
+            <!-- Guess headline -->
+            <p id="headline" aria-live="polite">
+                Draw anything
+            </p>
+
+            <!-- Drawing canvas -->
+            <div class="canvas-container">
+                <canvas
+                    id="pad"
+                    width="800"
+                    height="800"
+                    aria-label="Drawing pad"
+                ></canvas>
+            </div>
+
+            <!-- Drawing controls -->
+            <div class="controls">
+
+                <button id="undo" type="button">
+                    Undo
+                </button>
+
+                <button id="clear" type="button">
+                    Clear
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Prediction section -->
+        <section class="prediction-section">
+
+            <h2>Top 3 Guesses</h2>
+
+            <!-- Predictions will be added later -->
+            <ol id="bars"></ol>
+
+        </section>
+
+        <!-- Small image preview -->
+        <section class="preview-section">
+
+            <h2>28 × 28 Preview</h2>
+
+            <canvas
+                id="tiny"
+                width="28"
+                height="28"
+            ></canvas>
+
+        </section>
+
+    </main>
+
+    <!-- Load TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+
+    <!-- Load our JavaScript file -->
+    <script src="app.js"></script>
+
+</body>
+</html>
+    
